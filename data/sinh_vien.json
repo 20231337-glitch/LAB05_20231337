@@ -1,0 +1,20 @@
+[
+    {
+        "ma_sv": "20231337",
+        "ho_ten": "Trịnh Hoàng Thành",
+        "lop": "DCCNTT14.4",
+        "email": "20231337@eaut.edu.vn"
+    },
+    {
+        "ma_sv": "20230001",
+        "ho_ten": "Nguyễn Văn An",
+        "lop": "DCCNTT14.4",
+        "email": "20230001@eaut.edu.vn"
+    },
+    {
+        "ma_sv": "20230002",
+        "ho_ten": "Trần Thị Bình",
+        "lop": "DCCNTT14.3",
+        "email": "20230002@eaut.edu.vn"
+    }
+]

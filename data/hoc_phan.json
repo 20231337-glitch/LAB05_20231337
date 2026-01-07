@@ -1,0 +1,26 @@
+[
+    {
+        "ma_hp": "IT3220",
+        "ten_hp": "Lập trình Web với PHP",
+        "tin_chi": 3,
+        "icon": "💻"
+    },
+    {
+        "ma_hp": "IT1110",
+        "ten_hp": "Nhập môn lập trình",
+        "tin_chi": 3,
+        "icon": "📚"
+    },
+    {
+        "ma_hp": "IT2220",
+        "ten_hp": "Cơ sở dữ liệu",
+        "tin_chi": 3,
+        "icon": "🗄️"
+    },
+    {
+        "ma_hp": "IT3320",
+        "ten_hp": "Mạng máy tính",
+        "tin_chi": 3,
+        "icon": "🌐"
+    }
+]

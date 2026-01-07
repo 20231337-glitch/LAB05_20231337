@@ -1,0 +1,89 @@
+[
+    {
+        "ma_don": "DH20260107094002-39aa99",
+        "ten_dang_nhap": "user",
+        "ten_hien_thi": "Người dùng",
+        "thoi_gian": "07\/01\/2026 09:40:02",
+        "tong_tien": 220000,
+        "items": [
+            {
+                "ma": "SP001",
+                "ten": "Áo sơ mi nam",
+                "gia": 220000,
+                "so_luong": 1,
+                "thanh_tien": 220000
+            }
+        ]
+    },
+    {
+        "ma_don": "DH20260107094018-66303e",
+        "ten_dang_nhap": "user",
+        "ten_hien_thi": "Người dùng",
+        "thoi_gian": "07\/01\/2026 09:40:18",
+        "tong_tien": 220000,
+        "items": [
+            {
+                "ma": "SP001",
+                "ten": "Áo sơ mi nam",
+                "gia": 220000,
+                "so_luong": 1,
+                "thanh_tien": 220000
+            }
+        ]
+    },
+    {
+        "ma_don": "DH20260107100218-85770a",
+        "ten_dang_nhap": "admin",
+        "ten_hien_thi": "Quản trị viên",
+        "thoi_gian": "07\/01\/2026 10:02:18",
+        "tong_tien": 220000,
+        "items": [
+            {
+                "ma": "SP001",
+                "ten": "Áo sơ mi nam",
+                "gia": 220000,
+                "so_luong": 1,
+                "thanh_tien": 220000
+            }
+        ]
+    },
+    {
+        "ma_don": "DH20260107100722-dc9c9d",
+        "ten_dang_nhap": "user",
+        "ten_hien_thi": "Người dùng",
+        "thoi_gian": "07\/01\/2026 10:07:22",
+        "tong_tien": 570000,
+        "items": [
+            {
+                "ma": "SP001",
+                "ten": "Áo sơ mi nam",
+                "gia": 220000,
+                "so_luong": 1,
+                "thanh_tien": 220000
+            },
+            {
+                "ma": "SP002",
+                "ten": "Quần jean nữ",
+                "gia": 350000,
+                "so_luong": 1,
+                "thanh_tien": 350000
+            }
+        ]
+    },
+    {
+        "ma_don": "DH20260107100757-bf916d",
+        "ten_dang_nhap": "admin",
+        "ten_hien_thi": "Quản trị viên",
+        "thoi_gian": "07\/01\/2026 10:07:57",
+        "tong_tien": 220000,
+        "items": [
+            {
+                "ma": "SP001",
+                "ten": "Áo sơ mi nam",
+                "gia": 220000,
+                "so_luong": 1,
+                "thanh_tien": 220000
+            }
+        ]
+    }
+]
